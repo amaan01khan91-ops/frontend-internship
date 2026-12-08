@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>To-Do Tests</title>
+  <style>body{font-family:Arial,sans-serif;max-width:600px;margin:30px auto}.pass{color:green}.fail{color:red}</style>
+</head>
+<body>
+  <h1>Unit Tests - To-Do Logic</h1>
+  <ul id="results"></ul>
+  <p id="summary"></p>
+  <script src="logic.js"></script>
+  <script>
+    var passed = 0, failed = 0;
+    function test(name, condition) {
+      var li = document.createElement("li");
+      li.textContent = (condition ? "PASS: " : "FAIL: ") + name;
+      li.className = condition ? "pass" : "fail";
+      document.getElementById("results").appendChild(li);
+      condition ? passed++ : failed++;
+    }
+
+    var a = addTask([], "Learn HTML");
+    test("addTask adds one task", a.length === 1);
+    test("new task is not done", a[0].done === false);
+    test("addTask ignores empty text", addTask([], "").length === 0);
+    test("addTask ignores spaces only", addTask([], "   ").length === 0);
+    test("addTask trims text", addTask([], "  Hi ")[0].text === "Hi");
+
+    var b = toggleTask(a, a[0].id);
+    test("toggleTask marks task done", b[0].done === true);
+    test("toggleTask twice goes back", toggleTask(b, b[0].id)[0].done === false);
+
+    test("deleteTask removes task", deleteTask(a, a[0].id).length === 0);
+    test("deleteTask wrong id keeps list", deleteTask(a, 12345).length === 1);
+
+    // Integration test: add -> toggle -> delete
+    var l = addTask([], "Task A");
+    l = addTask(l, "Task B");
+    l = toggleTask(l, l[0].id);
+    l = deleteTask(l, l[1].id);
+    test("integration: add, toggle, delete works together", l.length === 1 && l[0].done === true);
+
+    document.getElementById("summary").textContent = "Passed: " + passed + " | Failed: " + failed;
+  </script>
+</body>
+</html>

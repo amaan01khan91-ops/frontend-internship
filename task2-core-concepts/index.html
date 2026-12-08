@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Core Concepts Practice</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 700px; margin: 30px auto; padding: 0 16px; }
+    section { border: 1px solid #ddd; border-radius: 8px; padding: 16px; margin-bottom: 20px; }
+    .box { background: #f97316; color: #fff; padding: 12px; border-radius: 6px; }
+    .row { display: flex; gap: 10px; }
+    .row div { flex: 1; background: #fed7aa; padding: 10px; text-align: center; }
+    @media (max-width: 500px) { .row { flex-direction: column; } }
+  </style>
+</head>
+<body>
+  <h1>Core Concepts Practice</h1>
+
+  <section>
+    <h2>1. HTML + CSS (box and flexbox)</h2>
+    <div class="box">This is a styled box.</div>
+    <div class="row" style="margin-top:10px"><div>One</div><div>Two</div><div>Three</div></div>
+  </section>
+
+  <section>
+    <h2>2. JavaScript (button counter)</h2>
+    <p>Count: <span id="count">0</span></p>
+    <button id="plus">+1</button>
+  </section>
+
+  <section>
+    <h2>3. DOM (change text from input)</h2>
+    <input id="name" placeholder="Type your name">
+    <p id="greet">Hello!</p>
+  </section>
+
+  <script>
+    let count = 0;
+    document.getElementById("plus").addEventListener("click", function () {
+      count++;
+      document.getElementById("count").textContent = count;
+    });
+    document.getElementById("name").addEventListener("input", function (e) {
+      document.getElementById("greet").textContent = "Hello, " + (e.target.value || "friend") + "!";
+    });
+  </script>
+</body>
+</html>
