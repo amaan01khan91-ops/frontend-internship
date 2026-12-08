@@ -1,22 +1,12 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>To-Do App</title>
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <main class="card">
-    <h1>My To-Do List</h1>
-    <div class="add">
-      <input id="taskInput" type="text" placeholder="Add a new task...">
-      <button id="addBtn">Add</button>
-    </div>
-    <ul id="list"></ul>
-    <p id="empty">No tasks yet.</p>
-  </main>
-  <script src="logic.js"></script>
-  <script src="script.js"></script>
-</body>
-</html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Task 3 - To-Do App</title><link rel="stylesheet" href="../assets/theme.css"><link rel="stylesheet" href="style.css"></head>
+<body data-root="../" data-page="T3 Project"><main>
+<section class="hero" style="padding-bottom:10px"><p class="tag">✅ Task 3 • Practical Implementation Project</p>
+<h1><span class="g">My To-Do App</span> 📝</h1><p class="sub">Add, complete and delete tasks. Your list is saved in the browser 💾</p></section>
+<div class="card app">
+<div class="add"><input id="taskInput" placeholder="What do you want to do today? 🎯"><button class="btn" id="addBtn">Add ➕</button></div>
+<div class="bar"><i id="pr"></i></div><p id="cnt" class="sub" style="margin:0 0 8px"></p>
+<div class="row"><button class="btn f" data-f="all">All</button><button class="btn f" data-f="todo">⏳ Active</button><button class="btn f" data-f="done">✅ Done</button></div>
+<ul id="list"></ul><p id="empty" class="sub">🌱 No tasks yet. Add your first one!</p></div>
+</main><script src="logic.js"></script><script src="script.js"></script><script src="../assets/common.js"></script></body></html>

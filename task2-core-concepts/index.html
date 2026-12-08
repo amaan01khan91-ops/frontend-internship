@@ -1,48 +1,18 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Core Concepts Practice</title>
-  <style>
-    body { font-family: Arial, sans-serif; max-width: 700px; margin: 30px auto; padding: 0 16px; }
-    section { border: 1px solid #ddd; border-radius: 8px; padding: 16px; margin-bottom: 20px; }
-    .box { background: #f97316; color: #fff; padding: 12px; border-radius: 6px; }
-    .row { display: flex; gap: 10px; }
-    .row div { flex: 1; background: #fed7aa; padding: 10px; text-align: center; }
-    @media (max-width: 500px) { .row { flex-direction: column; } }
-  </style>
-</head>
-<body>
-  <h1>Core Concepts Practice</h1>
-
-  <section>
-    <h2>1. HTML + CSS (box and flexbox)</h2>
-    <div class="box">This is a styled box.</div>
-    <div class="row" style="margin-top:10px"><div>One</div><div>Two</div><div>Three</div></div>
-  </section>
-
-  <section>
-    <h2>2. JavaScript (button counter)</h2>
-    <p>Count: <span id="count">0</span></p>
-    <button id="plus">+1</button>
-  </section>
-
-  <section>
-    <h2>3. DOM (change text from input)</h2>
-    <input id="name" placeholder="Type your name">
-    <p id="greet">Hello!</p>
-  </section>
-
-  <script>
-    let count = 0;
-    document.getElementById("plus").addEventListener("click", function () {
-      count++;
-      document.getElementById("count").textContent = count;
-    });
-    document.getElementById("name").addEventListener("input", function (e) {
-      document.getElementById("greet").textContent = "Hello, " + (e.target.value || "friend") + "!";
-    });
-  </script>
-</body>
-</html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Task 2 - Core Concepts</title><link rel="stylesheet" href="../assets/theme.css">
+<style>.demo{height:90px;border-radius:14px;background:linear-gradient(90deg,#ff7a18,#8b5cf6);display:flex;align-items:center;justify-content:center;font-weight:700;margin:10px 0}.fx{display:flex;gap:8px}.fx div{flex:1;background:#ffffff22;padding:12px;text-align:center;border-radius:10px}.fx.col{flex-direction:column}</style></head>
+<body data-root="../" data-page="T2 Concepts"><main>
+<section class="hero"><p class="tag">🧩 Task 2 • Core Concepts and Skills</p>
+<h1>Play with <span class="g">HTML, CSS &amp; JS</span> 🎮</h1>
+<p class="sub">HTML is the skeleton 🦴, CSS is the style 🎨, JavaScript is the brain 🧠. Try the live demos!</p></section>
+<div class="grid">
+<div class="card"><span class="e">🔢</span><h3>JavaScript: Counter</h3><p>Events and variables.</p><h1 id="n">0</h1><button class="btn" id="p">➕</button><button class="btn d" id="m">➖</button></div>
+<div class="card"><span class="e">🎨</span><h3>CSS: Live Style</h3><p>Change radius and hue.</p><div class="demo" id="d">Style me!</div><input type="range" id="r" min="0" max="60" value="14"><input type="range" id="h" min="0" max="360" value="20"></div>
+<div class="card"><span class="e">🧬</span><h3>DOM: Greeting</h3><p>Type your name.</p><input id="nm" placeholder="Your name"><h3 id="gr">Hello, friend! 👋</h3></div>
+<div class="card"><span class="e">📐</span><h3>Flexbox</h3><p>Row or column.</p><div class="fx" id="fx"><div>1</div><div>2</div><div>3</div></div><button class="btn" id="tg">🔄 Toggle</button></div></div>
+<h2>🧠 Key Learnings</h2><div class="card"><span class="tag">Semantic HTML</span><span class="tag">Flexbox</span><span class="tag">Media queries</span><span class="tag">Event listeners</span><span class="tag">DOM</span><span class="tag">Console debugging</span></div>
+</main><script src="../assets/common.js"></script>
+<script>var c=0,$=function(i){return document.getElementById(i)};$("p").onclick=function(){$("n").textContent=++c};$("m").onclick=function(){$("n").textContent=--c};
+function st(){$("d").style.borderRadius=$("r").value+"px";$("d").style.filter="hue-rotate("+$("h").value+"deg)"}$("r").oninput=st;$("h").oninput=st;
+$("nm").oninput=function(e){$("gr").textContent="Hello, "+(e.target.value||"friend")+"! 👋"};$("tg").onclick=function(){$("fx").classList.toggle("col")};</script></body></html>

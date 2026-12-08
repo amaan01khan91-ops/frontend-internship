@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Task 5 - Deployment</title><link rel="stylesheet" href="../assets/theme.css"></head>
+<body data-root="../" data-page="T5 Deploy"><main>
+<section class="hero"><p class="tag">🌍 Task 5 • Deployment and Production</p>
+<h1>From code to <span class="g">live website</span> 🚀</h1><p class="sub">I deployed this project with GitHub Pages. Every push to <code>main</code> updates the site automatically.</p>
+<button class="btn" id="go">▶ Run Pipeline</button><a class="btn" href="https://amaan01khan91-ops.github.io/frontend-internship/">🌐 Live Site</a></section>
+<div class="grid" id="pl">
+<div class="card"><span class="e">📝</span><h3>1. Write Code</h3><p>Build and test locally with Live Server.</p></div>
+<div class="card"><span class="e">🧪</span><h3>2. Test</h3><p>Run the tests page, check the console.</p></div>
+<div class="card"><span class="e">⬆️</span><h3>3. git push</h3><p>Send commits to GitHub main branch.</p></div>
+<div class="card"><span class="e">⚙️</span><h3>4. Auto Build</h3><p>GitHub Pages builds the site.</p></div>
+<div class="card"><span class="e">🌐</span><h3>5. Live!</h3><p>Anyone can open the link.</p></div>
+<div class="card"><span class="e">📊</span><h3>6. Monitor</h3><p>Check mobile, desktop, console. Roll back with git revert.</p></div></div>
+<h2>✅ Production Checklist</h2><div class="card"><p>🔐 No secrets in code &nbsp; 🔗 Paths checked &nbsp; 📱 Mobile tested &nbsp; ⚡ No heavy dependencies &nbsp; ♻️ Rollback ready</p></div>
+</main><script src="../assets/common.js"></script>
+<script>document.getElementById("go").onclick=function(){document.querySelectorAll("#pl .card").forEach(function(e,i){e.style.boxShadow="none";setTimeout(function(){e.style.boxShadow="0 0 35px #22d3ee";var h=e.querySelector("h3");h.textContent=h.textContent.replace(/ ✔$/,"")+" ✔"},i*600)})};</script></body></html>

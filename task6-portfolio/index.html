@@ -1,48 +1,19 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>My Portfolio</title>
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <header>
-    <h1>YOUR NAME</h1>
-    <p>Frontend Developer (Fresher)</p>
-    <nav><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
-  </header>
-
-  <section id="about">
-    <h2>About Me</h2>
-    <p>I am a fresher learning frontend development. I like building simple and clean websites using HTML, CSS and JavaScript.</p>
-  </section>
-
-  <section id="skills">
-    <h2>Skills</h2>
-    <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Git &amp; GitHub</li></ul>
-  </section>
-
-  <section id="projects">
-    <h2>Projects</h2>
-    <div class="grid">
-      <div class="project"><h3>To-Do App</h3><p>Add, complete and delete tasks.</p><a href="../task3-todo-app/">Open</a></div>
-      <div class="project"><h3>Core Concepts</h3><p>Practice of HTML, CSS, JS and DOM.</p><a href="../task2-core-concepts/">Open</a></div>
-    </div>
-  </section>
-
-  <section id="contact">
-    <h2>Contact</h2>
-    <form id="contactForm">
-      <input id="cname" placeholder="Your name">
-      <input id="cemail" type="email" placeholder="Your email">
-      <textarea id="cmsg" placeholder="Message"></textarea>
-      <button type="submit">Send</button>
-      <p id="formMsg"></p>
-    </form>
-  </section>
-
-  <footer>&copy; 2026 YOUR NAME</footer>
-  <script src="script.js"></script>
-</body>
-</html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mohammad Amaan | Portfolio</title><link rel="stylesheet" href="../assets/theme.css"><link rel="stylesheet" href="style.css"></head>
+<body data-root="../" data-page="T6 Portfolio"><main>
+<section class="hero"><div class="av">👨‍💻</div><p class="tag">🏆 Task 6 • Final Project</p>
+<h1>I'm <span class="g">MOHAMMAD AMAAN</span></h1>
+<p class="sub" id="role"></p><a class="btn" href="#projects">See Projects 🚀</a><a class="btn" href="#contact">Contact Me 💌</a></section>
+<h2 id="about">🙋 About Me</h2><div class="card"><p>I am a fresher frontend developer from Delhi. During this 8-week internship I learned setup, core concepts, building, testing and deploying real projects. I enjoy making clean, colourful and animated websites 🎨</p></div>
+<h2>⚡ Skills</h2><div class="card"><b>HTML</b><div class="bar"><i data-w="90"></i></div><b>CSS</b><div class="bar"><i data-w="85"></i></div><b>JavaScript</b><div class="bar"><i data-w="75"></i></div><b>Git &amp; GitHub</b><div class="bar"><i data-w="80"></i></div><b>Three.js (basic)</b><div class="bar"><i data-w="50"></i></div></div>
+<h2 id="projects">🧱 Projects</h2>
+<div class="grid">
+<a class="card" href="../task3-todo-app/"><span class="e">✅</span><h3>To-Do App</h3><p>Add, filter, complete tasks with progress.</p><span class="tag">JS</span><span class="tag">localStorage</span></a>
+<a class="card" href="../task2-core-concepts/"><span class="e">🧩</span><h3>Concepts Lab</h3><p>Live demos of CSS, DOM and events.</p><span class="tag">HTML</span><span class="tag">CSS</span></a>
+<a class="card" href="../task3-todo-app/tests.html"><span class="e">🧪</span><h3>Test Runner</h3><p>Browser based unit tests.</p><span class="tag">Testing</span></a>
+<a class="card" href="../task5-deployment/"><span class="e">🌍</span><h3>Deployment</h3><p>GitHub Pages pipeline.</p><span class="tag">DevOps</span></a></div>
+<h2>🗺️ Internship Journey</h2><div class="card tl"><p>🛠️ <b>Task 1</b> Setup &amp; Hello World</p><p>🧩 <b>Task 2</b> Core Concepts</p><p>✅ <b>Task 3</b> To-Do Project</p><p>🧪 <b>Task 4</b> Testing &amp; QA</p><p>🌍 <b>Task 5</b> Deployment</p><p>🏆 <b>Task 6</b> Portfolio</p></div>
+<h2 id="contact">💌 Contact</h2>
+<form class="card" id="contactForm"><input id="cname" placeholder="Your name"><input id="cemail" type="email" placeholder="Your email"><textarea id="cmsg" rows="4" placeholder="Message"></textarea><button class="btn" type="submit">Send 📨</button><p id="formMsg"></p></form>
+</main><script src="../assets/common.js"></script><script src="script.js"></script></body></html>
