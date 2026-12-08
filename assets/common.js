@@ -16,8 +16,8 @@ sc.onload=function(){try{
 var r=new THREE.WebGLRenderer({canvas:cv,alpha:true,antialias:true}),s=new THREE.Scene(),c=new THREE.PerspectiveCamera(60,1,.1,100);c.position.z=14;
 var pts=[];for(var i=0;i<900;i++)pts.push((Math.random()-.5)*40,(Math.random()-.5)*40,(Math.random()-.5)*40);
 var g=new THREE.BufferGeometry();g.setAttribute("position",new THREE.Float32BufferAttribute(pts,3));
-var P=new THREE.Points(g,new THREE.PointsMaterial({color:0xffa060,size:.07}));s.add(P);
-var sh=[[new THREE.IcosahedronGeometry(2.2),0xff7a18,-6,2],[new THREE.TorusKnotGeometry(1.3,.4,80,12),0x8b5cf6,7,-2],[new THREE.OctahedronGeometry(1.6),0x22d3ee,0,-6]].map(function(a){var m=new THREE.Mesh(a[0],new THREE.MeshBasicMaterial({color:a[1],wireframe:true}));m.position.set(a[2],a[3],-2);s.add(m);return m});
+var P=new THREE.Points(g,new THREE.PointsMaterial({color:0x3b82f6,size:.07}));s.add(P);
+var sh=[[new THREE.IcosahedronGeometry(2.2),0x2563eb,-6,2],[new THREE.TorusKnotGeometry(1.3,.4,80,12),0x38bdf8,7,-2],[new THREE.OctahedronGeometry(1.6),0x6366f1,0,-6]].map(function(a){var m=new THREE.Mesh(a[0],new THREE.MeshBasicMaterial({color:a[1],wireframe:true}));m.position.set(a[2],a[3],-2);s.add(m);return m});
 var mx=0,my=0;addEventListener("mousemove",function(e){mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5});
 function rs(){r.setSize(innerWidth,innerHeight);c.aspect=innerWidth/innerHeight;c.updateProjectionMatrix()}rs();addEventListener("resize",rs);
 (function a(){requestAnimationFrame(a);sh.forEach(function(m,i){m.rotation.x+=.004*(i+1);m.rotation.y+=.006});P.rotation.y+=.0006;c.position.x+=(mx*4-c.position.x)*.03;c.position.y+=(-my*4-c.position.y)*.03;c.lookAt(0,0,0);r.render(s,c)})();

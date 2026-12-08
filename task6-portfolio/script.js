@@ -3,6 +3,6 @@ var roles=["Frontend Developer 💻","UI Enthusiast 🎨","Fast Learner 🧠","P
 document.getElementById("contactForm").addEventListener("submit",function(e){
   e.preventDefault();
   var n=document.getElementById("cname").value.trim(),m=document.getElementById("cemail").value.trim(),g=document.getElementById("cmsg").value.trim(),o=document.getElementById("formMsg");
-  if(!n||!m||!g){o.textContent="⚠️ Please fill all fields.";o.style.color="#f87171";return}
-  o.textContent="🎉 Thanks "+n+"! Your message was received.";o.style.color="#4ade80";this.reset();
+  if(!n||!m||!g){o.textContent="⚠️ Please fill all fields.";o.style.color="#dc2626";return}
+  o.textContent="🎉 Thanks "+n+"! Your message was received.";o.style.color="#16a34a";this.reset();
 });
